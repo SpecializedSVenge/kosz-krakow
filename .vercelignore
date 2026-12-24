@@ -1,0 +1,12 @@
+.data/
+.env*
+.vercel/
+.git/
+.next/
+coverage/
+node_modules/
+*.tsbuildinfo
+*.log
+/Podluzna-38B-2.ics
+README.md
+AGENTS.md
